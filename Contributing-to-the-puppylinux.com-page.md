@@ -4,7 +4,7 @@ First you must [join GitHub](https://help.github.com/articles/signing-up-for-a-n
 
 ## Edit your fork
 
-Your fork is your repository. Once you have edited a page you can issue a [pull requst](https://yangsu.github.io/pull-request-tutorial/) so that we can consider your changes which will become part of the (puppylinux.com](http://puppylinux.com) website.
+Your fork is your repository. Once you have edited a page you can issue a [pull request](https://yangsu.github.io/pull-request-tutorial/) so that we can consider your changes which will become part of the [puppylinux.com](http://puppylinux.com) website.
 
 Pages are written in [kramdown](http://kramdown.gettalong.org/) which is a super-set of [markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). It is very simple and easy to learn and very similar to markdown so if you already know that then you are well enough to being on your way.
 
